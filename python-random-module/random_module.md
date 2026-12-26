@@ -1,7 +1,7 @@
 # Zahra Behzad
 ## Presenting the Random Module in Python
 ### Artificial Intelligence Lab Course
-### Instructor: Professor Younesi
+### Instructor: Dr. Younesi
 ### Fall 2024
 
 #### The random module in Python is an essential tool for generating and manipulating random integers in Python.
