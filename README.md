@@ -1,6 +1,6 @@
 # AI Lab Teaching Materials
 
-Materials I taught as a Teaching Assistant for the undergraduate (B.Sc.) Artificial Intelligence Laboratory course (Instructor: Professor Younesi, Fall 2024).
+Materials I taught as a Teaching Assistant for the undergraduate (B.Sc.) Artificial Intelligence Laboratory course (Instructor: Dr. Younesi, Fall 2024).
 
 **Author:** Zahra Behzad
 
