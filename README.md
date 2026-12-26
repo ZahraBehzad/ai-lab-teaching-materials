@@ -11,7 +11,6 @@ Materials I taught as a Teaching Assistant for the undergraduate (B.Sc.) Artific
 | [python-random-module](python-random-module/) | Python’s built-in `random` module, with examples |
 | [git-and-github](git-and-github/) | Introduction to GitHub (slide deck) |
 | [tic-tac-toe](tic-tac-toe/) | Two-player console Tic-Tac-Toe game |
-| [archive](archive/) | An earlier draft of the `random` module notebook |
 
 The materials were originally written in Persian and have been translated into English.
 
