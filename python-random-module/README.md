@@ -8,14 +8,6 @@ A lesson introducing Python’s built-in `random` module.
 - Working with lists: `choice()`, `sample()`, `shuffle()`
 - Examples: prize draw, number guessing game, password generator, random-colored circles with `turtle`
 
-## Files
-
-| File | Description |
-|---|---|
-| `random_module.ipynb` | Main notebook |
-| `random_module.md` | Markdown version, readable directly on GitHub |
-| `random_module.html` | HTML export (download and open in a browser) |
-
 ## Running
 
 ```bash
